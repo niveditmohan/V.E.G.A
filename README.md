@@ -9,8 +9,10 @@
 ![Workspace](workspace.png)
 
 | CAD studio | Image research |
-|---|---|
+|---|---| 
 | ![CAD studio](cad-studio.png) | ![Image research](image-research.png) |
+| Weather | Flights |
+| ![Weather](weather.png) | ![Flights](flights.PNG) |
 
 _Screenshots use sample data._
 
