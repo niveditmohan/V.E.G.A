@@ -1,0 +1,29 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Python unit tests (stub CAD engine)
+        run: python -m unittest tests.test_cad_runner tests.test_launcher
+      - name: JavaScript syntax check
+        run: |
+          python - <<'PY'
+          import re
+          h = open('VEGA.html', encoding='utf-8').read()
+          open('/tmp/vega.js', 'w').write(re.findall(r'<script>(.*?)</script>', h, re.S)[-1])
+          PY
+          node --check /tmp/vega.js
+      - name: No secrets or personal data committed
+        run: |
+          ! git ls-files | grep -E '(^|/)(vega_state\.json|\.env)$'
+          ! grep -rEn "AIza[0-9A-Za-z_-]{30,}|sk-ant-[0-9A-Za-z_-]{20,}|gsk_[0-9A-Za-z]{30,}" --exclude-dir=.git .
