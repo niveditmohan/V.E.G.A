@@ -46,7 +46,7 @@ Run `setup_cad.sh` (macOS/Linux) or `setup_cad.bat` (Windows) once. It creates a
 ## Legal
 
 - Code: [MIT Licence](LICENSE). Third-party components and data attribution: [THIRD_PARTY_NOTICES](docs/THIRD_PARTY_NOTICES.md).
-- [Terms of use and disclaimer](docs/TERMS.md) · [Privacy notice](docs/PRIVACY.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md).
+- [Terms of use and disclaimer](TERMS.md) · [Privacy notice](PRIVACY.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md).
 - Vega is independent and **not affiliated with** Google, Groq, Anthropic, or any other service it can connect to; all trademarks belong to their owners.
 - You are responsible for your API costs, the content you create, and for using cameras and data sources you are allowed to use.
 
