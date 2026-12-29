@@ -93,7 +93,7 @@ Every capability below is a function in `VEGA.html` reached through `smartRoute(
 
 ## Credits
 
-build123d (Apache-2.0) is the CAD engine; Leaflet and hls.js are loaded from a CDN. The project `nazirlouis/ada_v2` (MIT) was read for architecture ideas only; **no code was copied**. See [THIRD_PARTY_NOTICES](docs/THIRD_PARTY_NOTICES.md).
+build123d (Apache-2.0) is the CAD engine; Leaflet and hls.js are loaded from a CDN. The project `nazirlouis/ada_v2` (MIT) was read for architecture ideas only; **no code was copied**. See [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
 
 ## Tests (tests/)
 
