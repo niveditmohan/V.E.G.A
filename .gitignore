@@ -1,0 +1,19 @@
+# Personal data: never commit
+data/
+vega_state.json
+vega_projects/
+*.env
+.env*
+secrets*
+keys*.txt
+
+# Build and runtime
+.venv_cad/
+cad_tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
