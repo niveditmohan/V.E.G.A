@@ -2,13 +2,13 @@
 
 **A private, local-first AI workspace** for research, brainstorming and parametric CAD. Talk or type; Vega keeps projects, mind maps, image research, a 3D CAD studio, weather, flights, cameras and music in one single-file web app that runs **on your own computer**.
 
-> **Your data stays with you.** No Vega account, no Vega server, no telemetry. Your chat goes only to the AI provider you choose, using your own API key. Read the [Privacy notice](docs/PRIVACY.md) and the [Terms and disclaimer](docs/TERMS.md) before use. Vega is experimental: AI can be wrong, and CAD or electronics output must be verified before you rely on it.
+> **Your data stays with you.** No Vega account, no Vega server, no telemetry. Your chat goes only to the AI provider you choose, using your own API key. Read the [Privacy notice](PRIVACY.md) and the [Terms and disclaimer](TERMS.md) before use. Vega is experimental: AI can be wrong, and CAD or electronics output must be verified before you rely on it.
 
-![Workspace](docs/screenshots/workspace.png)
+![Workspace](workspace.png)
 
 | CAD studio | Image research |
 |---|---|
-| ![CAD studio](docs/screenshots/cad-studio.png) | ![Image research](docs/screenshots/image-research.png) |
+| ![CAD studio](cad-studio.png) | ![Image research](image-research.png) |
 
 _Screenshots use sample data._
 
