@@ -4,9 +4,9 @@
 
 **A private, local-first AI workspace** for research, brainstorming and parametric CAD. Talk or type; Vega keeps projects, mind maps, image research, a 3D CAD studio, weather, flights, cameras and music in one single-file web app that runs **on your own computer**.
 
-> **Your data stays with you.** No Vega account, no Vega server, no telemetry. Your chat goes only to the AI provider you choose, using your own API key. Read the [Privacy notice](PRIVACY.md) and the [Terms and disclaimer](TERMS.md) before use. Vega is experimental: AI can be wrong, and CAD or electronics output must be verified before you rely on it.
+> **Your data stays with you.** No Vega account, no Vega server, no telemetry. Your chat goes only to the AI provider you choose, using your own API key. Read the [Privacy notice](docs/PRIVACY.md) and the [Terms and disclaimer](docs/TERMS.md) before use. Vega is experimental: AI can be wrong, and CAD or electronics output must be verified before you rely on it.
 
-![Workspace](workspace.png)
+![Workspace](docs/screenshots/workspace.png)
 
 ## Screenshots
 
@@ -16,16 +16,16 @@
     <th align="center">Image research</th>
   </tr>
   <tr>
-    <td><img src="cad-studio.png" alt="CAD studio" width="100%"></td>
-    <td><img src="image-research.png" alt="Image research" width="100%"></td>
+    <td><img src="docs/screenshots/cad-studio.png" alt="CAD studio" width="100%"></td>
+    <td><img src="docs/screenshots/image-research.png" alt="Image research" width="100%"></td>
   </tr>
   <tr>
     <th align="center">Weather</th>
     <th align="center">Flights</th>
   </tr>
   <tr>
-    <td><img src="weather.png" alt="Weather" width="100%"></td>
-    <td><img src="flights.PNG" alt="Flights" width="100%"></td>
+    <td><img src="docs/screenshots/weather.png" alt="Weather" width="100%"></td>
+    <td><img src="docs/screenshots/flights.PNG" alt="Flights" width="100%"></td>
   </tr>
 </table>
 
@@ -62,8 +62,8 @@ Run `setup_cad.sh` (macOS/Linux) or `setup_cad.bat` (Windows) once. It creates a
 
 ## Legal
 
-- Code: [MIT Licence](LICENSE). Third-party components and data attribution: [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
-- [Terms of use and disclaimer](TERMS.md) · [Privacy notice](PRIVACY.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md).
+- Code: [MIT Licence](LICENSE). Third-party components and data attribution: [THIRD_PARTY_NOTICES](docs/THIRD_PARTY_NOTICES.md).
+- [Terms of use and disclaimer](docs/TERMS.md) · [Privacy notice](docs/PRIVACY.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md).
 - Vega is independent and **not affiliated with** Google, Groq, Anthropic, or any other service it can connect to; all trademarks belong to their owners.
 - You are responsible for your API costs, the content you create, and for using cameras and data sources you are allowed to use.
 
@@ -112,7 +112,7 @@ Every capability below is a function in `VEGA.html` reached through `smartRoute(
 
 ## Credits
 
-build123d (Apache-2.0) is the CAD engine; Leaflet and hls.js are loaded from a CDN. The project `nazirlouis/ada_v2` (MIT) was read for architecture ideas only; **no code was copied**. See [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
+build123d (Apache-2.0) is the CAD engine; Leaflet and hls.js are loaded from a CDN. The project `nazirlouis/ada_v2` (MIT) was read for architecture ideas only; **no code was copied**. See [THIRD_PARTY_NOTICES](docs/THIRD_PARTY_NOTICES.md).
 
 ## Tests (tests/)
 
