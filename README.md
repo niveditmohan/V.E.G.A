@@ -1,4 +1,4 @@
-# V.E.G.A - Virtual Electronic General Assistant &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Mark IX
+# V.E.G.A - Virtual Electronic General Assistant &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Mark IX
 
 ![banner](vega-banner.png)
 
