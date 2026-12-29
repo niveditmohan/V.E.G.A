@@ -8,6 +8,8 @@
 
 ![Workspace](workspace.png)
 
+## Screenshots
+
 | CAD studio | Image research |
 |---|---| 
 | ![CAD studio](cad-studio.png) | ![Image research](image-research.png) |
