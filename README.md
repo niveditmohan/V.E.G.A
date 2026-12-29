@@ -10,11 +10,24 @@
 
 ## Screenshots
 
-| CAD studio | Image research |
-|---|---| 
-| ![CAD studio](cad-studio.png) | ![Image research](image-research.png) |
-| Weather | Flights |
-| ![Weather](weather.png) | ![Flights](flights.PNG) |
+<table>
+  <tr>
+    <th align="center">CAD studio</th>
+    <th align="center">Image research</th>
+  </tr>
+  <tr>
+    <td><img src="cad-studio.png" alt="CAD studio" width="100%"></td>
+    <td><img src="image-research.png" alt="Image research" width="100%"></td>
+  </tr>
+  <tr>
+    <th align="center">Weather</th>
+    <th align="center">Flights</th>
+  </tr>
+  <tr>
+    <td><img src="weather.png" alt="Weather" width="100%"></td>
+    <td><img src="flights.PNG" alt="Flights" width="100%"></td>
+  </tr>
+</table>
 
 _Screenshots use sample data._
 
