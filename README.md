@@ -1,4 +1,6 @@
-# Vega · Mark 9
+# V.E.G.A · Mark IX  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Virtual Electronic General Assistant 
+
+![banner](vega-banner.png)
 
 **A private, local-first AI workspace** for research, brainstorming and parametric CAD. Talk or type; Vega keeps projects, mind maps, image research, a 3D CAD studio, weather, flights, cameras and music in one single-file web app that runs **on your own computer**.
 
