@@ -114,3 +114,7 @@ build123d (Apache-2.0) is the CAD engine; Leaflet and hls.js are loaded from a C
 7. The viewport is a custom renderer, not Three.js, to avoid a CDN dependency; very large meshes (hundreds of thousands of triangles) may be slow.
 8. Image search depends on third-party endpoints (DuckDuckGo scraping via the launcher is fragile) and Pollinations availability.
 9. No accuracy percentage is claimed for AI explanations. Cited steps point to the sources actually retrieved, everything else is tagged unverified.
+
+## License
+
+[MIT](LICENSE)
