@@ -1,6 +1,6 @@
-# V.E.G.A - Virtual Electronic General Assistant
-
 ![banner](vega-banner.png)
+
+# V.E.G.A - Virtual Electronic General Assistant
 
 **A private, local-first AI workspace** for research, brainstorming and parametric CAD. Talk or type; Vega keeps projects, mind maps, image research, a 3D CAD studio, weather, flights, cameras and music in one single-file web app that runs **on your own computer**.
 
